@@ -16,7 +16,7 @@ publications:
     year: 2024
     url: "https://doi.org/10.1002/adfm.202309989"
     scholar_id: "Yu9lHQgAAAAJ:YsMSGLbcyi4C"
-    citations: 84   # snapshot, updated weekly by .github/workflows/scholar.yml
+    citations: 88   # snapshot, updated weekly by .github/workflows/scholar.yml
     image: "/images/papers/afm-2024-liquid-metal.jpg"
   - title: "Spiral Large-Dimension Microfluidic Channel for Flow-Rate- and Particle-Size-Insensitive Focusing by the Stabilization and Acceleration of Secondary Flow"
     authors: "Shaofei Shen, Lei Zhao, Hanjie Bai, Yali Zhang, Yanbing Niu, Chang Tian, Henryk Chan"
@@ -24,7 +24,7 @@ publications:
     year: 2024
     url: "https://doi.org/10.1021/acs.analchem.3c04897"
     scholar_id: "Yu9lHQgAAAAJ:eQOLeE2rZwMC"
-    citations: 19   # snapshot, updated weekly by .github/workflows/scholar.yml
+    citations: 20   # snapshot, updated weekly by .github/workflows/scholar.yml
   - title: "A Novel Real-Time Arrhythmia Detection Model Using YOLOv8"
     authors: "Guang Jun Nicholas Ang, Aritejh Kr Goil, Henryk Chan, Jieyi Jeric Lew, Xin Chun Lee, Raihan Bin Ahmad Mustaffa, Timotius Jason, Ze Ting Woon, Bingquan Shen"
     note: "Co-first author"
@@ -32,7 +32,7 @@ publications:
     year: 2023
     url: "https://arxiv.org/abs/2305.16727"
     scholar_id: "Yu9lHQgAAAAJ:UebtZRa9Y70C"
-    citations: 29   # snapshot, updated weekly by .github/workflows/scholar.yml
+    citations: 31   # snapshot, updated weekly by .github/workflows/scholar.yml
   - title: "High-Throughput Blood Plasma Extraction in a Dimension-Confined Double-Spiral Channel"
     authors: "Shaofei Shen, Hanjie Bai, Xin Wang, Henryk Chan, Yanbing Niu, Weiwen Li, Chang Tian, Xiaoping Li"
     venue: "Analytical Chemistry"

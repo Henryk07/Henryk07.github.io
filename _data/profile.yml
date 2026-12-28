@@ -11,7 +11,7 @@ tagline:
 
 # Total citations snapshot, updated weekly by .github/workflows/scholar.yml.
 # The page also refreshes it live from the google-scholar-stats branch.
-citations_fallback: 163
+citations_fallback: 170
 
 links:
   academic:
